@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on Wanfam documentation and preparing for final presentaion. I recently finished working on Emobilis Final project and also Ngao Labs Capstone project on Data Science and Machine Learning<br>I am looking forward to colaborating on any ML or python django related project<br>I am looking forward to help with solving real world problems<br>I am currently learning Python- django and ML concepts
+I recently finished working on Data Science and Machine Learning<br>I am looking forward to colaborating on any ML or python django related project<br>I am looking forward to help with solving real world problems<br>I am currently learning Python- django and ML concepts
 
 
 ## 🌐 Socials:
